@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Complete React project",
+    "description": "Finish building all UI components with proper styling.\nIntegrate API endpoints and handle loading states.\nTest responsiveness and fix any remaining issues.",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-04-25"
+  },
+  {
+    "id": 2,
+    "title": "Practice Next.js",
+    "description": "Study core concepts like SSR, SSG, and ISR in depth.\nBuild small demo projects to understand rendering behavior.\nExplore caching and dynamic routing features.",
+    "status": "in-progress",
+    "priority": "medium",
+    "dueDate": "2026-04-28"
+  },
+  {
+    "id": 3,
+    "title": "Upload designs to Shutterstock",
+    "description": "Prepare 5 high-quality Arabic calligraphy designs.\nAdd proper titles, tags, and descriptions for SEO.\nUpload and review submission guidelines before publishing.",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-04-22"
+  },
+  {
+    "id": 4,
+    "title": "Fix bugs in project",
+    "description": "Identify issues related to API data fetching.\nDebug errors and improve error handling logic.\nEnsure smooth user experience across all pages.",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-04-23"
+  },
+  {
+    "id": 5,
+    "title": "Read a programming book",
+    "description": "Read at least 20 pages of a JavaScript book.\nTake notes on important concepts and examples.\nTry to apply learned topics in small practice tasks.",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2026-04-20"
+  },
+  {
+    "id": 6,
+    "title": "Workout",
+    "description": "Do 30 minutes of physical exercise.\nInclude stretching, cardio, and light strength training.\nMaintain consistency and track daily progress.",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-04-21"
+  },
+  {
+    "id": 7,
+    "title": "Client meeting",
+    "description": "Prepare discussion points for logo design project.\nUnderstand client requirements and expectations clearly.\nTake notes and plan next steps after the meeting.",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-04-21"
+  },
+  {
+    "id": 8,
+    "title": "Update portfolio",
+    "description": "Select best recent design works for showcasing.\nOrganize projects with proper descriptions and visuals.\nUpdate website or platform with latest content.",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-04-30"
+  },
+  {
+    "id": 9,
+    "title": "Learn TypeScript",
+    "description": "Study basic types, interfaces, and type safety.\nConvert a small JavaScript project into TypeScript.\nUnderstand errors and improve code quality.",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-05-02"
+  },
+  {
+    "id": 10,
+    "title": "Backup files",
+    "description": "Collect all important files from local storage.\nUpload them to a secure cloud storage platform.\nVerify backups and organize folders properly.",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2026-04-19"
+  }
+]
